@@ -1,0 +1,11 @@
+---
+- name: Stop Apache2 service on localhost
+  hosts: localhost
+  become: true
+ 
+  tasks:
+    - name: Stop Apache2
+      ansible.builtin.service:
+        name: apache2
+        state: stopped 
+
